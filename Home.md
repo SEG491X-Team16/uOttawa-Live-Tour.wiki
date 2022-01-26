@@ -1,1 +1,1 @@
-Welcome to the uOttawa-Live-Maps wiki!
+Welcome to the uOttawa Live Tour wiki!
