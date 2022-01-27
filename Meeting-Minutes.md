@@ -1,0 +1,1 @@
+The primary channel for communication between teammates will be our Discord channel. However, all meetings and voice calls will have meeting minutes recorded here.
