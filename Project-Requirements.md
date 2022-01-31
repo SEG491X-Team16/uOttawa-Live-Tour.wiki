@@ -47,4 +47,22 @@ These are our preliminary requirements.
 **NFR-04:** The app shall request user permission before accessing the device’s camera or location services.
 
 
+***
 
+
+## Prelimiary Mock-Ups
+
+(We will clean these up and expand them once we have a more concrete idea of our app and how we want it to function. 
+We want to play will AR in Unity first to get a full idea of what we can do.)
+
+![Home Page of App](https://github.com/SEG491X-Team16/uOttawa-Live-Tour/wiki/images/mock_3_home_page.png "Home Page of App")
+Figure 1. Home Page of App will have two buttons. One to start the Guided Tour. The other will start Roam mode. There will also be a button to access app settings.
+
+![App Guidance 1](https://github.com/SEG491X-Team16/uOttawa-Live-Tour/wiki/images/mock_1_guidance.png "App Guidance 1")
+Figure 2. An example of the guidance of the app during a guided tour. The arrows will be projected in the AR world.
+
+![App Guidance 2](https://github.com/SEG491X-Team16/uOttawa-Live-Tour/wiki/images/mock_4_guidance_2.png "App Guidance 2")
+Figure 3. Another example of the guidance in app during a guided tour. The destination will be marked in AR. 
+
+![At a Building](https://github.com/SEG491X-Team16/uOttawa-Live-Tour/wiki/images/mock_2_at_building.png "At a Building")
+Figure 4. When at a destination on the tour, images and info about the point on the tour will be displayed.
