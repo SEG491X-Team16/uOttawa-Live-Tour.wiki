@@ -10,7 +10,12 @@ The primary channel for communication between teammates will be our Discord chan
 * Spent lots of time discussing different ways to display the information about buildings and if there was a way we could provide some kind of support for indoor navigation (for the services Monique requested). Tried to come to an understanding between all 4 of us as to how we see this info displayed.
 
 ## 2022/02/04
-* Divided up work to do User Stories, Use Cases and story boarding over the weekend
+* Divided up work to do User Stories, Use Cases, story boarding and research into architecture over the weekend
 * Discussed goals for MVP
 * Discussed ways for everybody to test/build the app
 * Discussed options for two design questions to think about and revisit next meeting: How to start the tour if people are not at the starting point(ie. how to direct them there)? and When do we start showing items in AR (ie. we don't want to show everything all the time, might be hard on phone)?
+
+## 2022/02/07
+* Reviewed everybody's work on User Stories, Use Cases, story boarding and research into architecture
+* The story boards led to some discussion over the design of the UI and its goals. Specifically, there was a discussion about whether to drop the 3D map of the campus in AR and replace it with a more standard 2D map on the bottom third of the device screen during navigation. The second option would require less work and allow us to focus on other more key parts of the app at the cost of some of the uniqueness of the UI.
+* The architecture research led to lots of discussion about different alternatives for frameworks and libraries to use to build the directions and navigation portion of the app. Several options will be investigated: AR + GPS (a unity asset), ARCore Cloud Anchors (a google service) or just building our own system (other options are still new and we're not sure of how good they are). The plan is to test out these different options and compare them to determine the best one
