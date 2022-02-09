@@ -15,6 +15,7 @@ Basic flow:
 1. Proceeds to Building Detected Use Case
 
 Alternate paths:
+
 4.1 a) User is not on campus
 
 4.1 b) Error message is displayed
@@ -50,6 +51,7 @@ Basic flow:
 1. Building is highlighted in AR map
 
 Alternate paths:
+
 1.2 a) Server cannot be contacted
 
 1.2 b) Error message is displayed with retry button
@@ -68,7 +70,8 @@ Basic flow:
 1. AR map is updated with next building
 
 Alternate paths:
-2.1 a) User is on last building od tour
+
+2.1 a) User is on last building of tour
 
 2.1 b) Proceeds to Finish Tour Use Case
 
