@@ -19,3 +19,9 @@ The primary channel for communication between teammates will be our Discord chan
 * Reviewed everybody's work on User Stories, Use Cases, story boarding and research into architecture
 * The story boards led to some discussion over the design of the UI and its goals. Specifically, there was a discussion about whether to drop the 3D map of the campus in AR and replace it with a more standard 2D map on the bottom third of the device screen during navigation. The second option would require less work and allow us to focus on other more key parts of the app at the cost of some of the uniqueness of the UI.
 * The architecture research led to lots of discussion about different alternatives for frameworks and libraries to use to build the directions and navigation portion of the app. Several options will be investigated: AR + GPS (a unity asset), ARCore Cloud Anchors (a google service) or just building our own system (other options are still new and we're not sure of how good they are). The plan is to test out these different options and compare them to determine the best one
+
+## 2022/02/08
+* Reviewed results of investigations into the different frameworks (mentioned in previous meeting minutes)
+* Investigated how to integrate ARCore Cloud Anchors into Unity together since it is difficult to find anything on even which library/asset to use to odo so even though the documentation says it should be possible (it just doesn't say how)
+* Came up with alternatives to the libraries/frameworks already investigated since each of them had issues that we might be able to work around but would still present problems
+
