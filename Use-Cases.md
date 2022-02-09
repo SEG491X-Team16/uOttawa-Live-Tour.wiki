@@ -16,8 +16,11 @@ Basic flow:
 
 Alternate paths:
 4.1 a) User is not on campus
+
 4.1 b) Error message is displayed
+
 4.2 a) Tabaret hall is not detected
+
 4.2 b) Directions to Tabaret Hall are displayed
 		
 ### Use Case: Change Language
@@ -48,6 +51,7 @@ Basic flow:
 
 Alternate paths:
 1.2 a) Server cannot be contacted
+
 1.2 b) Error message is displayed with retry button
 
 ### Use Case: Next building
@@ -65,6 +69,7 @@ Basic flow:
 
 Alternate paths:
 2.1 a) User is on last building od tour
+
 2.1 b) Proceeds to Finish Tour Use Case
 
 ### Use Case: Off Route
