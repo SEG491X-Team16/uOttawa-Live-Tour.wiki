@@ -2,7 +2,9 @@
 
 ### Use Case: Start Tour
 Summary: User starts a live tour of uOttawa
+
 Preconditions: GPS and Camera permissions are enabled
+
 Postconditions: 
 Basic flow:
 1. User selects Guided Tour
