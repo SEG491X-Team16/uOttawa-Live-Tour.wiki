@@ -25,3 +25,6 @@ The primary channel for communication between teammates will be our Discord chan
 * Investigated how to integrate ARCore Cloud Anchors into Unity together since it is difficult to find anything on even which library/asset to use to odo so even though the documentation says it should be possible (it just doesn't say how)
 * Came up with alternatives to the libraries/frameworks already investigated since each of them had issues that we might be able to work around but would still present problems
 
+## 2022/02/09
+* Prepped for meeting with potential client
+
