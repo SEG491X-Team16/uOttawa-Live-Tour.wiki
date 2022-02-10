@@ -28,6 +28,7 @@ These are our preliminary requirements.
 
 **FR-12-A:** In Roam mode, the app shall allow users to follow no set path and identify buildings in any order.
 
+**FR-13:** In cases where the tour route is not accessible for people with mobility issues, the app will provide alternative directions for an accessible path that does not use stairs.
 
 ***
 
