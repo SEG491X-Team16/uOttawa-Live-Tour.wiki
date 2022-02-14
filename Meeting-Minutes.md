@@ -22,9 +22,13 @@ The primary channel for communication between teammates will be our Discord chan
 
 ## 2022/02/08
 * Reviewed results of investigations into the different frameworks (mentioned in previous meeting minutes)
-* Investigated how to integrate ARCore Cloud Anchors into Unity together since it is difficult to find anything on even which library/asset to use to odo so even though the documentation says it should be possible (it just doesn't say how)
+* Investigated how to integrate ARCore Cloud Anchors into Unity together since it is difficult to find anything on even which library/asset to use to do so even though the documentation says it should be possible (it just doesn't say how)
 * Came up with alternatives to the libraries/frameworks already investigated since each of them had issues that we might be able to work around but would still present problems
 
 ## 2022/02/09
 * Prepped for meeting with potential client
 
+## 2022/02/14
+* Worked together to get the Cloud Anchors Unity sample up and running so it can be tested
+* Added all our tasks to GitHub Issues
+* Assigned tasks for first Sprint
