@@ -32,3 +32,18 @@ The primary channel for communication between teammates will be our Discord chan
 * Worked together to get the Cloud Anchors Unity sample up and running so it can be tested
 * Added all our tasks to GitHub Issues
 * Assigned tasks for first Sprint
+
+## 2022/02/18
+* Met with Rahatara to discuss current progress
+
+## 2022/02/22(21?)
+* Alan showed his working 3D map and arrow model
+* Other sprint updates from teammates and general check-in of tasks
+
+## 2022/02/25
+* Met up to respond to Jolianne's email and schedule meeting with her
+* Angelica explained GitHub setup for CI with tests
+* Spent a lot of time fixing Clouds Demo to try and figure out why it doesn't work on phones other than Loïc's
+* Spent a lot of time trying to figure out why GitHub wasn't letting Haifa commit to it
+* Finished Sprint 1 so we discussed where we are and what our next steps are
+* Refined our current task list further and assigned tasks for Sprint 2
