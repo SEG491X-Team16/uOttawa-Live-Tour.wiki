@@ -47,3 +47,8 @@ The primary channel for communication between teammates will be our Discord chan
 * Spent a lot of time trying to figure out why GitHub wasn't letting Haifa commit to it
 * Finished Sprint 1 so we discussed where we are and what our next steps are
 * Refined our current task list further and assigned tasks for Sprint 2
+
+## 2022/03/01
+* Met with Jolianne to discuss possibly being a client
+* Met afterwards to set meeting time with Rahatara and discuss how to debug in Unity
+* Debugged cloud anchors app not working on one teammate's computer but working fine on another's
