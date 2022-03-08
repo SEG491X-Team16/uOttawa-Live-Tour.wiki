@@ -52,3 +52,10 @@ The primary channel for communication between teammates will be our Discord chan
 * Met with Jolianne to discuss possibly being a client
 * Met afterwards to set meeting time with Rahatara and discuss how to debug in Unity
 * Debugged cloud anchors app not working on one teammate's computer but working fine on another's
+
+## 2022/03/08
+* Wrote reply to Joilanne to set up meeting
+* Everybody provided updates on their progress towards Sprint goals
+* Alan demoed his guidance to start of tour
+* Angelica explained the PathManager and path guidance between tour stops
+* Worked on fixing bug that prevents Git from pushing after Firebase is integrated into Unity
