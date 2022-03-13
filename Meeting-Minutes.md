@@ -59,3 +59,12 @@ The primary channel for communication between teammates will be our Discord chan
 * Alan demoed his guidance to start of tour
 * Angelica explained the PathManager and path guidance between tour stops
 * Worked on fixing bug that prevents Git from pushing after Firebase is integrated into Unity
+
+## 2022/03/11
+* Set up meeting with Joilanne
+* Alan demoed his updates to the start of app guidance
+* Everyone gave updates on their progress
+
+## 2022/03/13
+* Discussed new Firebase issue
+* Discussed everybody's progress and what's left to be done on the app since we've only got about 3 weeks
