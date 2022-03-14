@@ -68,3 +68,8 @@ The primary channel for communication between teammates will be our Discord chan
 ## 2022/03/13
 * Discussed new Firebase issue
 * Discussed everybody's progress and what's left to be done on the app since we've only got about 3 weeks
+
+## 2022/03/14
+* Loic fixed the Firebase issue! :)
+* Sorted out who is doing what for sprint 3
+* Dealt with Haifa's git merging issue
