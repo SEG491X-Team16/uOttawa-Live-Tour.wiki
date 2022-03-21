@@ -73,3 +73,9 @@ The primary channel for communication between teammates will be our Discord chan
 * Loic fixed the Firebase issue! :)
 * Sorted out who is doing what for sprint 3
 * Dealt with Haifa's git merging issue
+
+## 2022/03/16 - Client Meeting
+* Gave Joilanne link to repo
+* Went over requirements, mockups and our plan for what will be completed this semester vs next semester
+* Alan and Loic demoed the university map and cloud anchors respectively
+* Set up remaining meetings for the rest of the semester
