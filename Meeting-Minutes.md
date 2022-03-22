@@ -79,3 +79,10 @@ The primary channel for communication between teammates will be our Discord chan
 * Went over requirements, mockups and our plan for what will be completed this semester vs next semester
 * Alan and Loic demoed the university map and cloud anchors respectively
 * Set up remaining meetings for the rest of the semester
+
+## 2022/03/22
+* Discussed whether team members want to spend some time working on the project over the summer --> Yes, but with reduced and irregular hours compared to currently
+* Quickly discussed app icon ideas 
+* Resolved conflict issues in Haifa's UI branch pull request to main
+* Everyone gave updates on current progress of their assigned tasks
+* Discussed issue Angelica has been having with path markers offset due to GPS inaccuracies
