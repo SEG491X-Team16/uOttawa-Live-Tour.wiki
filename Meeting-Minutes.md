@@ -86,3 +86,12 @@ The primary channel for communication between teammates will be our Discord chan
 * Resolved conflict issues in Haifa's UI branch pull request to main
 * Everyone gave updates on current progress of their assigned tasks
 * Discussed issue Angelica has been having with path markers offset due to GPS inaccuracies
+
+## 2022/03/25
+* Gave updates on current work
+
+## 2022/03/29
+* Set up next Sprint 
+* Discussed what's left to do and how we're going to get it done
+* Briefly discussed what's needed to fit everything together
+* Everybody gave updates on current work
