@@ -89,6 +89,8 @@ The primary channel for communication between teammates will be our Discord chan
 
 ## 2022/03/25
 * Gave updates on current work
+* Angelica further explained drift issue with the GPS waypoints more (with videos) and options were discussed
+* Alan gave a quick demo about possibly adding touch highlighting to the buildings on the map, due the amount of work that would be required it was decided that, at least for now, this would not be continued and added as a feature for the app
 
 ## 2022/03/29
 * Set up next Sprint 
