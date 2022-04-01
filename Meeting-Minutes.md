@@ -97,3 +97,10 @@ The primary channel for communication between teammates will be our Discord chan
 * Discussed what's left to do and how we're going to get it done
 * Briefly discussed what's needed to fit everything together
 * Everybody gave updates on current work
+
+## 2022/04/01 - Client Meeting
+* Discuss meeting over summer, will revisit in first week of May when everyone knows their work schedule
+* Updated Jolianne on our current progress and invited her to our semester end presentation
+* Requested resources for the final tour, Jolianne said she'd send them later
+* Jolianne requested an iPhone version of the app sometime over the summer so that she can test it out herself
+* Alan presented video of the 3D map to be used during the tour for a demo
