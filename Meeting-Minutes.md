@@ -104,3 +104,8 @@ The primary channel for communication between teammates will be our Discord chan
 * Requested resources for the final tour, Jolianne said she'd send them later
 * Jolianne requested an iPhone version of the app sometime over the summer so that she can test it out herself
 * Alan presented video of the 3D map to be used during the tour for a demo
+
+## 2022/04/02
+* Discuss updates on progress
+* Alan demoed an update to the 3D map
+* Planned out what needs to be done before Friday so we can be ready for the presentation on Monday
