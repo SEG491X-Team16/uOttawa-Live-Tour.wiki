@@ -109,3 +109,10 @@ The primary channel for communication between teammates will be our Discord chan
 * Discuss updates on progress
 * Alan demoed an update to the 3D map
 * Planned out what needs to be done before Friday so we can be ready for the presentation on Monday
+
+## 2022/04/07
+* Discussed what's left to be done before the presentation
+* Gave updates on the different tasks that people have been working on
+
+## 2022/04/08
+* Created the presentation slides for the final presentation/figured out what we wanted to talk about
