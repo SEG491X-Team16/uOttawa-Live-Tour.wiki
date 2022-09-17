@@ -117,7 +117,7 @@ The primary channel for communication between teammates will be our Discord chan
 ## 2022/04/08
 * Created the presentation slides for the final presentation/figured out what we wanted to talk about
 
-**Break for Summer**
+## Break for Summer
 (Over summer we had 4 client meetings: May 31, June 28, July 26 and Aug 23)
 
 ## 2022/09/12
