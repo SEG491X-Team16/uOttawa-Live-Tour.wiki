@@ -124,3 +124,9 @@ The primary channel for communication between teammates will be our Discord chan
 * Synced back up after the break
 * Tried to get MacBook from Prof working
 * Assigned tasks to everybody for the first sprint
+
+## 2022/09/29
+* Covered changes to Google's Cloud Anchors API and what new things they have
+* Discussed what we want to track for our presentation
+* Set tasks for next sprint
+* Discussed how we want the back/exit tour button to look on the app
