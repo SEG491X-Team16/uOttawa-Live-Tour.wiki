@@ -8,17 +8,23 @@ It's rather simple to build the app on Android as it can be done directly from U
 
 2a. Build
 
-a. After clicking Build, Unity will ask for a folder to save it in. Create a folder in the same level as the main unity project and call it Xcode_builds. ![Image of Step 2a](https://github.com/SEG491X-Team16/uOttawa-Live-Tour/wiki/images/build_ios_step2a.png)
+a. After clicking Build, Unity will ask for a folder to save it in. Create a folder in the same level as the main unity project and call it Xcode_builds.
+ ![Image of Step 2a](https://github.com/SEG491X-Team16/uOttawa-Live-Tour/wiki/images/build_ios_step2a.png)
 
-b. If the project has been built more than once, Unity will ask if it should replace or append to the current folder. Select replace. ![Image of Step 2b](https://raw.githubusercontent.com/wiki/SEG491X-Team16/uOttawa-Live-Tour/images/build_ios_step_2b.png)
+b. If the project has been built more than once, Unity will ask if it should replace or append to the current folder. Select replace. 
+![Image of Step 2b](https://raw.githubusercontent.com/wiki/SEG491X-Team16/uOttawa-Live-Tour/images/build_ios_step_2b.png)
 
-c. Once the build is complete, navigate to the xcode_builds folder in the Finder. Open the .xcodeworkspace file and not the .xcodeproj file. Opening the .xocdeproj file will cause the build to fail. ![Image of Step 2a-c](https://github.com/SEG491X-Team16/uOttawa-Live-Tour/wiki/images/build_ios_step2a_c.png)
+c. Once the build is complete, navigate to the xcode_builds folder in the Finder. Open the .xcodeworkspace file and not the .xcodeproj file. Opening the .xocdeproj file will cause the build to fail. 
+
+![Image of Step 2a-c](https://github.com/SEG491X-Team16/uOttawa-Live-Tour/wiki/images/build_ios_step2a_c.png)
 
 2b. Build and Run
 
-a. After clicking Build and Run, Unity will ask for a folder to save it in. Create a folder in the same level as the main unity project and call it Xcode_builds. ![Image of Step 2a](https://github.com/SEG491X-Team16/uOttawa-Live-Tour/wiki/images/build_ios_step2a.png)
+a. After clicking Build and Run, Unity will ask for a folder to save it in. Create a folder in the same level as the main unity project and call it Xcode_builds. 
+![Image of Step 2a](https://github.com/SEG491X-Team16/uOttawa-Live-Tour/wiki/images/build_ios_step2a.png)
 
-b. If the project has been built more than once, Unity will ask if it should replace or append to the current folder. Select replace. ![Image of Step 2b](https://raw.githubusercontent.com/wiki/SEG491X-Team16/uOttawa-Live-Tour/images/build_ios_step_2b.png)
+b. If the project has been built more than once, Unity will ask if it should replace or append to the current folder. Select replace. 
+![Image of Step 2b](https://raw.githubusercontent.com/wiki/SEG491X-Team16/uOttawa-Live-Tour/images/build_ios_step_2b.png)
 
 c. Unity may ask for permission to control Xcode. Click yes.
 
