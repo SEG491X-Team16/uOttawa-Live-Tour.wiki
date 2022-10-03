@@ -26,7 +26,9 @@ c. Unity may ask for permission to control Xcode. Click yes.
 
 4. Select Team, then select Add an Account. Then you will need to sign in to your Apple ID. If you have already added you Apple ID, you can just select it from the drop down. (This will get rid of the error about not being signed.)
 
-5. Now select Pods from the left-hand pane, then select Pods again from the inner left-hand pane, then select Build Settings. Scroll down to Build Options and set Enable Bitcode to Yes.
+5. Now select Pods from the left-hand pane, then select ARCore-ARCoreResources from the inner left-hand pane. Go to Signing & Capabilities, enable automatically managing signing and select your Apple ID for the team again.
+
+6. Now select Pods from the *inner* left-hand pane (Pods inside Pods, not the root Pods), then select Build Settings. Scroll down to Build Options and set Enable Bitcode to Yes.
 
 6. Now from the inner left-hand pane again, select PromisesObjC, make sure its setting for Enable Bitcode is also set to yes. (These last two steps fix errors about not having bitcode for FLBPromises.)
 
