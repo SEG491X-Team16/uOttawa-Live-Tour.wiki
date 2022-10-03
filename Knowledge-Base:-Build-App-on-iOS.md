@@ -1,0 +1,1 @@
+It's rather simple to build the app on Android as it can be done directly from Unity, however, building for iOS requires the use of XCode and a Macbook.
