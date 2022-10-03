@@ -30,10 +30,10 @@ c. Unity may ask for permission to control Xcode. Click yes.
 
 6. Now select Pods from the *inner* left-hand pane (Pods inside Pods, not the root Pods), then select Build Settings. Scroll down to Build Options and set Enable Bitcode to Yes.
 
-6. Now from the inner left-hand pane again, select PromisesObjC, make sure its setting for Enable Bitcode is also set to yes. (These last two steps fix errors about not having bitcode for FLBPromises.)
+7. Now from the inner left-hand pane again, select PromisesObjC, make sure its setting for Enable Bitcode is also set to yes. (These last two steps fix errors about not having bitcode for FLBPromises.)
 
-7. Connect the iPhone to the MacBook and make sure it has Developer Mode enabled. (On the phone go to Settings > Privacy & Security and scroll down to Developer Mode. Select it and use the toggle button to enable it.) The phone should show up as the destination across the top.
+8. Connect the iPhone to the MacBook and make sure it has Developer Mode enabled. (On the phone go to Settings > Privacy & Security and scroll down to Developer Mode. Select it and use the toggle button to enable it.) The phone should show up as the destination across the top.
 
-8. Click the play button on the top to build the app.
+9. Click the play button on the top to build the app.
 
 
