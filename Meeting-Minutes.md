@@ -130,3 +130,9 @@ The primary channel for communication between teammates will be our Discord chan
 * Discussed what we want to track for our presentation
 * Set tasks for next sprint
 * Discussed how we want the back/exit tour button to look on the app
+
+## 2022/10/06 - Client Meeting
+* Set up meetings for rest of semester
+* Updated client on status of Google's API change, and building on iOS
+* Client will review the tour script
+* Talked about how to get a copy of the app to the client
