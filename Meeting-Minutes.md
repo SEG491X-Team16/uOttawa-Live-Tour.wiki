@@ -136,3 +136,7 @@ The primary channel for communication between teammates will be our Discord chan
 * Updated client on status of Google's API change, and building on iOS
 * Client will review the tour script
 * Talked about how to get a copy of the app to the client
+
+## 2022/10/06
+* Final review of script before sending it to client
+* Tested updates to Google API to help decide whether to continue current method or switch to Google
