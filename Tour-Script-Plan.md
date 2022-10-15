@@ -1,3 +1,5 @@
+**(Copied from Google Doc)**
+
 <html><body>
 <!--StartFragment--><br / id="docs-internal-guid-f40a4789-7fff-3cc2-b96a-8bbee3836eda"><br /><div dir="ltr" style="margin-left:0pt;" align="left">
 
