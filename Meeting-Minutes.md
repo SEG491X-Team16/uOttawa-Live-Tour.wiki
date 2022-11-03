@@ -140,3 +140,25 @@ The primary channel for communication between teammates will be our Discord chan
 ## 2022/10/06
 * Final review of script before sending it to client
 * Tested updates to Google API to help decide whether to continue current method or switch to Google
+
+## 2022/10/13
+* Gave each other status updates
+* Discussed possible solutions to the positioning issues
+* Met with TA to give status update
+
+## 2022/10/17
+* Worked on Midterm presentation
+
+## 2022/10/19
+* Refined Midterm presentation and practiced it
+
+## 2022/10/20 - Client Meeting
+* Gave updates on progress: Text to audio recordings, updating UI, still moving to new API, adding automated tests, still fixing positioning
+* Discussed and decided to drop the Roam mode from the app
+* discussed how to get the app to them so they can test it
+
+## 2022/11/3
+* Went through all remaining tasks to develop plan for what needs to be done before end of semester
+* Assigned tasks for Sprint 9
+* Resolved issue where two teammates were working on the same part of the app(the Dialogues) but using different versions
+* Decided to drop the settings menu (since it basically serves no purpose because we can't update GPS and Camera permissions via the app)
