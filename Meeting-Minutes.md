@@ -162,3 +162,7 @@ The primary channel for communication between teammates will be our Discord chan
 * Assigned tasks for Sprint 9
 * Resolved issue where two teammates were working on the same part of the app(the Dialogues) but using different versions
 * Decided to drop the settings menu (since it basically serves no purpose because we can't update GPS and Camera permissions via the app)
+
+## 2022/11/10 - Client Meeting
+* Worked out when we will come in to give them a copy of the app for testing next week
+* provided updates on app development: changing positioning system again, redid most of the UI, removed the settings menu, added a simple tutorial to the beginning of the app, general polish behind the scenes
