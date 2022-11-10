@@ -166,3 +166,8 @@ The primary channel for communication between teammates will be our Discord chan
 ## 2022/11/10 - Client Meeting
 * Worked out when we will come in to give them a copy of the app for testing next week
 * provided updates on app development: changing positioning system again, redid most of the UI, removed the settings menu, added a simple tutorial to the beginning of the app, general polish behind the scenes
+
+## 2022/11/10
+* Alan demoed the arrows added to the AR map and some other UI improvements
+* Decided on exact time and plan we would go to clients office to demo app
+* Decided on time to meet with the TA
